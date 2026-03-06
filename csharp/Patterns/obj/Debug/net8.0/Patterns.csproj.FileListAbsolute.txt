@@ -1,0 +1,14 @@
+/home/udayakrishnan/Data_Structure/csharp/Patterns/bin/Debug/net8.0/Patterns
+/home/udayakrishnan/Data_Structure/csharp/Patterns/bin/Debug/net8.0/Patterns.deps.json
+/home/udayakrishnan/Data_Structure/csharp/Patterns/bin/Debug/net8.0/Patterns.runtimeconfig.json
+/home/udayakrishnan/Data_Structure/csharp/Patterns/bin/Debug/net8.0/Patterns.dll
+/home/udayakrishnan/Data_Structure/csharp/Patterns/bin/Debug/net8.0/Patterns.pdb
+/home/udayakrishnan/Data_Structure/csharp/Patterns/obj/Debug/net8.0/Patterns.GeneratedMSBuildEditorConfig.editorconfig
+/home/udayakrishnan/Data_Structure/csharp/Patterns/obj/Debug/net8.0/Patterns.AssemblyInfoInputs.cache
+/home/udayakrishnan/Data_Structure/csharp/Patterns/obj/Debug/net8.0/Patterns.AssemblyInfo.cs
+/home/udayakrishnan/Data_Structure/csharp/Patterns/obj/Debug/net8.0/Patterns.csproj.CoreCompileInputs.cache
+/home/udayakrishnan/Data_Structure/csharp/Patterns/obj/Debug/net8.0/Patterns.dll
+/home/udayakrishnan/Data_Structure/csharp/Patterns/obj/Debug/net8.0/refint/Patterns.dll
+/home/udayakrishnan/Data_Structure/csharp/Patterns/obj/Debug/net8.0/Patterns.pdb
+/home/udayakrishnan/Data_Structure/csharp/Patterns/obj/Debug/net8.0/Patterns.genruntimeconfig.cache
+/home/udayakrishnan/Data_Structure/csharp/Patterns/obj/Debug/net8.0/ref/Patterns.dll
