@@ -2,13 +2,15 @@
 {
     public static void Main()
     {
-        int[] arr={6,4,9,6,3,2,7,1,8,9};
+        int[] arr={6,6,5,5,4,4,4,2,2,1,1,0,0};
 
         int largest=findLargest(arr);
         int secondLargest=SecondLargest(arr);
+        int unique=RemoveDuplicate(arr);
 
         Console.WriteLine("largest:-"+largest);
         Console.WriteLine("secondLargest:-"+secondLargest);
+        Console.WriteLine("unique:-"+unique);
         
 
 
@@ -53,5 +55,44 @@
         }
 
         return secondLargest;
+    }
+
+
+
+    public static int RemoveDuplicate(int[] arr)
+    {
+        if (arr.Length == 0)
+        {
+            return 0;       
+         }
+
+         int x=0;
+
+         for (int i = 1; i < arr.Length; i++)
+        {
+            if (arr[x] != arr[i])
+            {
+                arr[x+1]=arr[i];
+                x++;
+
+            }
+        }
+
+        return x+1;
+    }
+
+
+    public static int RemoveElement(int[] arr,int val)
+    {
+        int x=0;
+        for(int i=0; i < arr.Length; i++)
+        {
+            if (arr[i] != val)
+            {
+                arr[x]=arr[i];
+                x=x+1;
+            }
+        }
+        return x;
     }
 }

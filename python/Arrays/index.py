@@ -1,6 +1,6 @@
 
 
-arr=[1,3,5,2,9,6,4,8,9];
+arr=[0,0,1,1,1,2,2,3,4,4,5,5,5];
 
 def findLargest(arr):
     if len(arr)==0:
@@ -39,7 +39,39 @@ def secondLargest(arr):
     return seclarg
 
 
-result=secondLargest(arr);
-print(result);
+# result=secondLargest(arr);
+# print(result);
+
+
+
+def removeDuplicates(arr) :
+    if len(arr) ==0 :
+        return 0;
+
+    x=0;
+    for i in range(1,len(arr)) :
+        if arr[x]!=arr[i] :
+            arr[x+1]=arr[i];
+            x=x+1;
+
+    return x+1;
+
+
+print(removeDuplicates(arr));
+
+
+
+def removeElement(arr,val) :
+    x=0;
+    for i in range(len(arr)):
+        if arr[i] !=val :
+            arr[x]=arr[i];
+            x=x+1;
+
+    return x;
+
+
+
+
 
 
